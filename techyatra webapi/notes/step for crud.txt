@@ -1,0 +1,28 @@
+1)create web api project
+2)download dependency
+entityframworkcore
+entityframworkcore.sqlserver
+entityframworkcore.tools
+3)add model folder add class
+
+4)Add Interface folder
+Interface method all are public
+define crud method
+
+5)create service folder
+implement interface method
+
+6)create context folder
+create a todo context class  inherit dbContext with DbSet
+
+7)Registered in db context in app setting.json
+
+8)inject dbContext in service implement crud
+
+9)Register service in program.cs
+
+10)create a controller and add your method there
+
+11)run migration with two command
+add-migration name
+update database

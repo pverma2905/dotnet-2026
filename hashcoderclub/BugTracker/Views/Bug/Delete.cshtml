@@ -1,0 +1,27 @@
+﻿@model BugModel
+
+@{
+	ViewData["Title"] = "Delete Bug";
+}
+
+<h2>Delete Bug</h2>
+
+<h4>Are you sure want to delete bug?</h4>
+
+<div>
+	<h3>@Model.Title</h3>
+	<div>
+		<strong>Description:</strong> @Model.Description
+	</div>
+	<div>
+		<strong>Status:</strong> @Model.Status
+	</div>
+	<div>
+		<strong>Severity:</strong> @Model.Severity
+	</div>
+	<form asp-action="DeleteBug" method="post" class="mt-3">
+		<input type="hidden" asp-for="Id" />
+		<button type="submit" class="btn btn-danger">Delete</button>
+		<a asp-action="Index" class="btn btn-secondary">Cancel</a>
+	</form>
+</div>

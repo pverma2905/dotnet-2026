@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\study\\2026\\dotnet\\hashcoderclub\\FIRSTMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE44181E-9AF9-45F7-9C0F-5ACF3F75CCD2}|FIRSTMVC\\FIRSTMVC.csproj|d:\\study\\2026\\dotnet\\hashcoderclub\\firstmvc\\firstmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DE44181E-9AF9-45F7-9C0F-5ACF3F75CCD2}|FIRSTMVC\\FIRSTMVC.csproj|solutionrelative:firstmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\study\\2026\\dotnet\\hashcoderclub\\FIRSTMVC\\FIRSTMVC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "FIRSTMVC\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\study\\2026\\dotnet\\hashcoderclub\\FIRSTMVC\\FIRSTMVC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "FIRSTMVC\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T11:18:08.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

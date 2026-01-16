@@ -1,0 +1,6 @@
+@Eccomerce_HostAddress = https://localhost:7074/weatherforecast
+
+GET {{Eccomerce_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

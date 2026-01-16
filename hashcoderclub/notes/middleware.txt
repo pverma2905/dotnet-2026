@@ -1,0 +1,27 @@
+it is used in
+=>logging
+=>authentication
+=>error handling
+=>cors
+=>routing
+=>static file handling
+
+
+app.Run()
+app.Use()
+app.MapGet()
+
+above all are middleware
+
+app.Run(); it does not pass the next middleaware / terminate the request
+
+app.Use(); it pass the request to next middleware
+
+=> Some Default middleaware are:-
+1)UseRouting()        -------- Matches the incoming route
+2)UseAuthentication() -------- Handle User Authentication
+3)UseAuthorization()  -------- Check User Permission
+4)UseStaticFiles()    -------- Serves Static Files
+5)UseHttpsRedirection() ------ Redirect Http to Https
+6)UseExceptionHandler() ------ Handle unhandled exception
+7)UseCors()  ----------- Enable cors policy

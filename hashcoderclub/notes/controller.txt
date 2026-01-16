@@ -1,0 +1,26 @@
+it controller the application
+it is a bridge in b/w model and view
+controller is a c# class
+it write orgainzed, reusable, testable code that handle applicatio logic
+
+
+=>it handle incoming http request
+=>processing the user input(form/api)
+=>interact with the model (database/data)
+=>return a response (View, JSON etc) tot the client
+
+
+=>in controller we can add multiple action method 
+
+Type of controller:-
+1)mvc controller
+2)web api controller
+
+1)mvc controller:- it return from the response view + JSON
+it inherit Controller class
+
+2)web api controller:- it return from the response json
+it inherit ControllerBase class
+
+=>flow of the application:-
+http request=>route is matched=>controller is instantiaed=>Action method is called=>Result(View, JSON) is returned

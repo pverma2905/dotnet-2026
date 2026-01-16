@@ -1,0 +1,18 @@
+Type of routing:-
+1)Convention Based routing
+2)Attribute based routing
+
+
+1)Convention based routing:-
+it is used in mvc
+
+https://localhost:7071/controller/action
+
+https://-> protocal
+
+localhost:7071-> domain name
+
+domain name/controller/action
+
+2)Attribute based routing:-
+it is used in web api

@@ -1,0 +1,5 @@
+tools=> nugged package manager=>package manager console
+
+update-database
+
+add-migration first

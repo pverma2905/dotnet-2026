@@ -1,0 +1,55 @@
+﻿@model List<BugModel>
+
+<h2>Bug List</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th>Severity</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var bug in Model)
+        {
+            <tr>
+                <td>@bug.Id</td>
+                <td>@bug.Title</td>
+                <td>@bug.Description</td>
+                <td>@bug.Status</td>
+                <td>@bug.Severity</td>
+
+                <td>
+                    <a asp-action="Details"
+                       asp-route-id="@bug.Id"
+                       class="btn btn-sm btn-info me-1">
+                        Details
+                    </a>
+
+                    <a asp-action="Edit"
+                       asp-route-id="@bug.Id"
+                       class="btn btn-sm btn-primary me-1">
+                        Edit
+                    </a>
+
+                    <a asp-action="DeleteBug"
+                       asp-route-id="@bug.Id"
+                       class="btn btn-sm btn-danger"
+                       onclick="return confirm('Are you sure you want to delete this bug?');">
+                        Delete
+                    </a>
+
+                    <a asp-action="ChangeStatus"
+                       asp-route-id="@bug.Id"
+                       class="btn btn-sm btn-warning">
+                        Change Status
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

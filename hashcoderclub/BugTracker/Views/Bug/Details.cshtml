@@ -1,0 +1,44 @@
+﻿@model BugModel
+
+@{
+    ViewData["Title"] = "Bug Details";
+}
+
+<h2 class="mb-3">Bug Details</h2>
+<hr />
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Title</h5>
+
+        <p class="card-text">
+            <strong>Description:</strong><br />
+            @Model.Description
+        </p>
+
+        <p>
+            <strong>Status:</strong>
+            <span class="badge bg-warning text-dark">
+                @Model.Status
+            </span>
+        </p>
+
+        <p>
+            <strong>Severity:</strong>
+            <span class="badge bg-danger">
+                @Model.Severity
+            </span>
+        </p>
+
+        <a asp-action="Edit"
+           asp-route-id="@Model.Id"
+           class="btn btn-primary">
+            Edit
+        </a>
+
+        <a asp-action="Index"
+           class="btn btn-secondary">
+            Back to List
+        </a>
+    </div>
+</div>
