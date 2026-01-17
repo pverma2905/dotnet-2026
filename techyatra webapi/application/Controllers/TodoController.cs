@@ -10,22 +10,20 @@ namespace Crud.Controllers
     [ApiController]
     public class TodoController : ControllerBase
     {
-        private readonly IToDoService _service;
-        //public ToDoController(IToDoService service)
-        //{
-        //    _service = service;
-        //}
+        //private readonly IToDoService _service;
+        private readonly IGenericRepository<Todo> _toDoService;
 
-        public TodoController(IToDoService service)
+        public TodoController(IToDoService service, IGenericRepository<Todo> toDoService)
         {
-            _service = service;
+            //_service = service;
+            _toDoService = toDoService;
         }
 
         // GET: api/<TodoController>
         [HttpGet]
         public List<Todo> Get()
         {
-            var tasks = _service.GetAllTodos();
+            var tasks = _toDoService.GetAll();
             return tasks;
         }
 
@@ -33,7 +31,7 @@ namespace Crud.Controllers
         [HttpGet("{id}")]
         public Todo Get(int id)
         {
-            var result = _service.GetTodoById(id);
+            var result = _toDoService.GetById(id);
             return result;
         }
 
@@ -41,7 +39,7 @@ namespace Crud.Controllers
         [HttpPost]
         public Todo Post([FromBody] Todo todo)
         {
-            var task = _service.CreateTodo(todo);
+            var task = _toDoService.Add(todo);
             return task;
         }
 
@@ -53,7 +51,7 @@ namespace Crud.Controllers
             {
                 throw new Exception("Please enter the valid details");
             }
-            var result = _service.UpdateTodo(value);
+            var result = _toDoService.Update(value, id);
             return result;
         }
 
@@ -61,7 +59,7 @@ namespace Crud.Controllers
         [HttpDelete("{id}")]
         public bool Delete(int id)
         {
-            bool result = _service.DeleteTodo(id);
+            bool result = _toDoService.Delete(id);
             return result;
         }
     }

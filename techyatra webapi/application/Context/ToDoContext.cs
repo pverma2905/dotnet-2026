@@ -9,6 +9,7 @@ namespace Crud.Context
         {
         }
         public DbSet<Todo> ToDos { get; set; }
+        public DbSet<User> Users { get; set; }
 
     }
 }
